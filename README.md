@@ -5,7 +5,7 @@
 
 <h1 align="center">Hi 👋, I'm Abdullah</h1>
 <h3 align="center">
-I’m a passionate Frontend Developer from Indonesia who loves transforming ideas into interactive and user-friendly web applications. 
+I’m a passionate Frontend Developer and Internet of Things from Indonesia who loves transforming ideas into interactive and user-friendly web applications. 
 Currently, I’m deepening my skills in <b>React.js</b> and <b>TypeScript</b>, focusing on building modern, scalable, and maintainable frontend architectures. 
 I enjoy turning complex problems into simple, elegant solutions, while continuously learning and exploring new technologies to grow as a developer.
 </h3>
