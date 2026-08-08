@@ -4,7 +4,7 @@
 
 <img src="https://media.tenor.com/WvTOavS6vK4AAAAi/shinchan-dance.gif" alt="Shinchan dancing" width="150" />
 
-### `node://abdullah-al-arifi` · `status: online`
+### `node://abdullah-al-arifi` · `status: online` · `signal: stable`
 
 <p>
 	<a href="https://github.com/AbdullahArif13"><img src="https://komarev.com/ghpvc/?username=AbdullahArif13&label=PROFILE%20VIEWS&color=e8394a&style=flat" alt="Profile views" /></a>
@@ -57,13 +57,21 @@ SIGNAL    :: Online
 </tr>
 </table>
 
-## `// github_trophies`
+## 🏆 GitHub Trophies
 
 <div align="center">
-	<img src="https://github-profile-trophy.vercel.app/?username=AbdullahArif13&theme=radical&no-frame=true&no-bg=true&margin-w=12&margin-h=12&row=2&column=4" alt="GitHub trophies" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,55:7a1420,100:e8394a&height=45&text=ACHIEVEMENT%20SIGNAL&fontSize=18&fontColor=f3e9e6&animation=fadeIn" alt="Achievement signal" width="100%" />
 </div>
 
-## `// tech_stack`
+<p align="center">
+  <i>Milestones detected across the GitHub orbit.</i>
+</p>
+
+<div align="center">
+	<img src="https://github-profile-trophy.vercel.app/?username=AbdullahArif13&theme=radical&no-frame=true&no-bg=true&margin-w=12&margin-h=12&row=2&column=4" alt="GitHub Trophies for Abdullah Al Arifi" />
+</div>
+
+## 🛰️ Tech Stack
 
 <div align="center">
 	<img src="https://skillicons.dev/icons?i=html,css,js,react,typescript,python,arduino,raspberrypi,linux,cisco&theme=dark" alt="Technology stack" />
@@ -85,7 +93,7 @@ SIGNAL    :: Online
 
 </details>
 
-## `// github_telemetry`
+## 📡 GitHub Telemetry
 
 <div align="center">
 	<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AbdullahArif13&show_icons=true&hide_border=true&title_color=e8394a&icon_color=ff5a3c&text_color=f3e9e6&bg_color=050816" alt="GitHub stats" />
