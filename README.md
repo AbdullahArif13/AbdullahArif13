@@ -1,73 +1,107 @@
-<!-- Shinchan Animation -->
-<p align="center">
-  <img src="https://media.tenor.com/WvTOavS6vK4AAAAi/shinchan-dance.gif" alt="shinchan" width="200" />
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:14213d,72:7a1420,100:e8394a&height=190&section=header&text=Abdullah%20Al%20Arifi&fontSize=42&fontColor=f3e9e6&animation=twinkling&fontAlignY=38&desc=Network%20Engineer%20%7C%20IoT%20Builder%20%7C%20Frontend%20Explorer&descAlignY=62&descSize=16" alt="Abdullah Al Arifi header" width="100%" />
+
+<img src="https://media.tenor.com/WvTOavS6vK4AAAAi/shinchan-dance.gif" alt="Shinchan dancing" width="150" />
+
+### `node://abdullah-al-arifi` · `status: online`
+
+<p>
+	<a href="https://github.com/AbdullahArif13"><img src="https://komarev.com/ghpvc/?username=AbdullahArif13&label=PROFILE%20VIEWS&color=e8394a&style=flat" alt="Profile views" /></a>
+	<a href="https://github.com/AbdullahArif13?tab=followers"><img src="https://img.shields.io/github/followers/AbdullahArif13?label=FOLLOWERS&style=flat&color=7a1420" alt="GitHub followers" /></a>
+	<img src="https://img.shields.io/badge/FOCUS-NETWORK%20%2B%20IoT-14213d?style=flat" alt="Network and IoT focus" />
 </p>
 
-<h1 align="center">Hi 👋, I'm Abdullah</h1>
-<h3 align="center">
-I’m a passionate Frontend Developer and Internet of Things from Indonesia who loves transforming ideas into interactive and user-friendly web applications. 
-Currently, I’m deepening my skills in <b>React.js</b> and <b>TypeScript</b>, focusing on building modern, scalable, and maintainable frontend architectures. 
-I enjoy turning complex problems into simple, elegant solutions, while continuously learning and exploring new technologies to grow as a developer.
-</h3>
-
-<p align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=abdullaharifi&label=Profile%20views&color=0e75b6&style=flat" alt="abdullaharifi" /> 
+<p>
+	<a href="https://www.linkedin.com/in/aalarifial"><img src="https://img.shields.io/badge/LinkedIn-aalarifial-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+	<a href="mailto:aalarifi32@gmail.com"><img src="https://img.shields.io/badge/Email-aalarifi32%40gmail.com-e8394a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+	<a href="https://github.com/AbdullahArif13"><img src="https://img.shields.io/badge/GitHub-AbdullahArif13-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
+
+</div>
 
 ---
 
-<h3 align="center">🏆 GitHub Trophies</h3>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=abdullaharifi&theme=radical&no-frame=false&no-bg=true&margin-w=15&margin-h=15&row=2&column=4" />
+<table>
+<tr>
+<td width="58%" valign="top">
+
+## `> whoami`
+
+I am **Abdullah Al Arifi**, a Network Engineer from Indonesia who enjoys building reliable infrastructure and connecting hardware to useful software.
+
+My current orbit is around:
+
+- Network infrastructure, routing, switching, and security
+- Internet of Things systems from hardware to protocol
+- Interactive frontend experiences with React
+- Learning TypeScript and maintainable frontend architecture
+
+> `packet delivered successfully`
+
+</td>
+<td width="42%" valign="top">
+
+## `// telemetry`
+
+```text
+LOCATION  :: Indonesia
+ROLE      :: Network Engineer
+FOCUS     :: IoT / Infrastructure
+STACK     :: React / JavaScript
+UPTIME    :: Always learning
+SIGNAL    :: Online
+```
+
+</td>
+</tr>
+</table>
+
+## `// github_trophies`
+
+<div align="center">
+	<img src="https://github-profile-trophy.vercel.app/?username=AbdullahArif13&theme=radical&no-frame=true&no-bg=true&margin-w=12&margin-h=12&row=2&column=4" alt="GitHub trophies" />
+</div>
+
+## `// tech_stack`
+
+<div align="center">
+	<img src="https://skillicons.dev/icons?i=html,css,js,react,typescript,python,arduino,raspberrypi,linux,cisco&theme=dark" alt="Technology stack" />
+</div>
+
+<details>
+<summary><b>networking & IoT toolkit</b></summary>
+<br />
+
+<p>
+	<img src="https://img.shields.io/badge/Routing%20%26%20Switching-e8394a?style=flat-square" alt="Routing and switching" />
+	<img src="https://img.shields.io/badge/VLAN%20%26%20Trunking-7a1420?style=flat-square" alt="VLAN and trunking" />
+	<img src="https://img.shields.io/badge/MQTT-14213d?style=flat-square" alt="MQTT" />
+	<img src="https://img.shields.io/badge/ESP32-0f766e?style=flat-square" alt="ESP32" />
+	<img src="https://img.shields.io/badge/Wireshark-2563eb?style=flat-square" alt="Wireshark" />
+	<img src="https://img.shields.io/badge/MikroTik-ef4444?style=flat-square" alt="MikroTik" />
+	<img src="https://img.shields.io/badge/Linux-f59e0b?style=flat-square&logo=linux&logoColor=111827" alt="Linux" />
 </p>
+
+</details>
+
+## `// github_telemetry`
+
+<div align="center">
+	<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AbdullahArif13&show_icons=true&hide_border=true&title_color=e8394a&icon_color=ff5a3c&text_color=f3e9e6&bg_color=050816" alt="GitHub stats" />
+	<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdullahArif13&layout=compact&hide_border=true&title_color=e8394a&text_color=f3e9e6&bg_color=050816" alt="Top languages" />
+</div>
+
+<div align="center">
+	<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=AbdullahArif13&hide_border=true&background=050816&ring=e8394a&fire=ff5a3c&currStreakLabel=f3e9e6&sideLabels=b99a9b&dates=7a5f60" alt="GitHub streak" />
+</div>
 
 ---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/aalarifial" target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" />
-</a>
-<a href="https://instagram.com/aalarifi32" target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="instagram" height="30" width="40" />
-</a>
-</p>
+<div align="center">
 
----
+### `explore the signal · build something that stays connected`
 
-<h3 align="left">🛠️ Languages and Tools:</h3>
-<p align="left"> 
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-  </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
-  </a> 
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> 
-  </a> 
-  <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> 
-  </a> 
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e8394a,35:7a1420,70:14213d,100:050816&height=100&section=footer" alt="Footer signal" width="100%" />
 
----
-
-<h3 align="center">📊 GitHub Stats</h3>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=abdullaharifi&show_icons=true&locale=en&layout=compact&theme=radical" alt="top-langs" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abdullaharifi&show_icons=true&locale=en&theme=radical" alt="github-stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abdullaharifi&theme=radical" alt="github-streak" />
-</p>
+</div>
